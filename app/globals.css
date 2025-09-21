@@ -1,6 +1,23 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@utility loop-scroll {
+  animation: loop-scroll 25s linear infinite;
+}
+
+@utility paused {
+  animation-play-state :paused
+}
+
+@keyframes loop-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -43,7 +60,7 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(100% 0.00011 271.152 / 0.895);
+  --background: oklch(100% 0.00011 271.152 / 0.781);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
